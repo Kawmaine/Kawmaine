@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey, I'm Kawmaine 👋
 
-<!--
-**Kawmaine/Kawmaine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Nexthink Engineer on the Eli Lilly endpoint team through Apex Systems, based in Indianapolis. Years of hospital IT behind me at IU Health and Franciscan Health, plus MSP work.
 
-Here are some ideas to get you started:
+## What I work on
+* Nexthink: NQL, remote actions, campaigns, digital employee experience
+* macOS admin and Bash scripting
+* PowerShell for Windows endpoints
+* Jira and change management
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Learning right now
+* Bash, going deeper
+* GitHub Actions
+* CompTIA Security+
+
+## Off the clock
+* Building local AI agents on my RTX 3090 Ti home lab
+* Making music
+
+## Certs
+* Nexthink NQL
+* ITIL 4 Foundation
+* Google AI Essentials (Ivy Tech)
+
+## Find me
+[LinkedIn](https://www.linkedin.com/in/kawmaine/)
