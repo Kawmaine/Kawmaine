@@ -37,12 +37,25 @@ $paths = @(
   (Join-Path $env:LOCALAPPDATA "Antigravity"),
   (Join-Path $env:LOCALAPPDATA "Programs\Antigravity"),
   (Join-Path $env:USERPROFILE "ComfyUI"),
-  "C:\ComfyUI"
+  "C:\ComfyUI",
+  "G:\"
 )
 foreach ($path in $paths) {
   if ($path -and (Test-Path $path)) {
     Write-Output "path present $path"
   }
+}
+
+if (Test-Path "G:\") {
+  Write-Output "g_drive=present"
+  Get-ChildItem -LiteralPath "G:\" -Force -ErrorAction SilentlyContinue |
+    Select-Object -First 80 |
+    ForEach-Object {
+      $kind = if ($_.PSIsContainer) { "dir" } else { "file" }
+      Write-Output "g_drive $kind $($_.Name)"
+    }
+} else {
+  Write-Output "g_drive=missing"
 }
 
 if (Get-Command ollama -ErrorAction SilentlyContinue) {

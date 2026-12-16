@@ -49,6 +49,13 @@ if have ollama; then
   ollama list 2>/dev/null || true
 fi
 
+for mount in /mnt/g /media/g /g; do
+  if [ -d "$mount" ]; then
+    echo "g_drive=present path=$mount"
+    find "$mount" -mindepth 1 -maxdepth 1 -printf 'g_drive %y %f\n' 2>/dev/null | head -n 80
+  fi
+done
+
 if pgrep -f "cursor-agent worker start" >/dev/null 2>&1 || pgrep -f "agent worker start" >/dev/null 2>&1; then
   echo "worker_process=running"
 else

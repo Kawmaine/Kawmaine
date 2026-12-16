@@ -2,7 +2,9 @@
 
 When you get home, run one command on the PC, leave that worker running, then come back to the Grok Build chat and say `start`.
 
-The PC has to be on and signed in. This chat cannot power the machine on or start the worker by itself.
+The local AI stays on the G drive. On `start`, this chat reads Antigravity for how that setup works, then you can ask it to generate, update the setup, answer questions, or download and install something.
+
+The PC has to be on and signed in. This chat cannot power the machine on or start the worker by itself. If the worker is already running, you can send those requests before you get home.
 
 ## Windows
 
